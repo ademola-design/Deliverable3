@@ -1,0 +1,22 @@
+.form-group{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
+#container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#content{
+    text-align: center;
+    width: 24%;
+}
+
+input{
+    height: 25px;
+}
